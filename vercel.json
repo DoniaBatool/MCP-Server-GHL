@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "name": "ghl-mcp-server",
+  "builds": [
+    {
+      "src": "dist/index.js",
+      "use": "@vercel/node"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "dist/index.js"
+    }
+  ],
+  "env": {
+    "GHL_API_KEY": "@ghl-api-key",
+    "GHL_LOCATION_ID": "@ghl-location-id"
+  }
+}
